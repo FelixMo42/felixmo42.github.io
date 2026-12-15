@@ -19,6 +19,18 @@
             margin-top: 10px;
         }
 
+        /* On narrow screens, stack the date above the title and drop the indent */
+        @media (max-width: 600px) {
+            .d-range {
+                display: block;
+                width: auto;
+            }
+
+            .job-desc {
+                padding-left: 0;
+            }
+        }
+
         h1 {
             border-bottom: 1px solid black;
         }
